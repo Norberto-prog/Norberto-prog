@@ -20,7 +20,7 @@ I enjoy building systems end-to-end — from data ingestion and backend logic to
 
 ## 💼 Experience
 
-### Software Engineer — MMD-TC Capital Limited
+### Software Engineer - MMD-TC Capital Limited
 
 Currently working on **AI and backend systems**, including:
 
@@ -33,7 +33,7 @@ Currently working on **AI and backend systems**, including:
 
 ---
 
-### Full-stack Developer — LogiFact Systems
+### Full-stack Developer - LogiFact Systems
 
 Worked on business-critical **Warehouse Management Systems (WMS)**.
 
@@ -47,7 +47,7 @@ Responsibilities included:
 
 ---
 
-### AI / Web Developer — Freelance
+### AI / Web Developer - Freelance
 
 Worked on various AI and web projects, including:
 
@@ -124,7 +124,7 @@ Machine learning system for automatic email and spam classification.
 ## 🎓 Education
 
 **Bachelor of Engineering in Computer Science**
-Polish-Japanese Academy of Information Technology — Warsaw
+Polish-Japanese Academy of Information Technology - Warsaw
 
 2021 – 2025
 
@@ -132,15 +132,15 @@ Polish-Japanese Academy of Information Technology — Warsaw
 
 ## 📜 Certifications
 
-* **Information Systems Security** — CyberSkiller
-* **Personal Data Protection & GDPR** — PIN Consulting
+* **Information Systems Security** - CyberSkiller
+* **Personal Data Protection & GDPR** - PIN Consulting
 
 ---
 
 ## 🌍 Languages
 
-* 🇬🇧 English — **B2/C1**
-* 🇯🇵 Japanese — **A1**
+* 🇬🇧 English - **B2/C1**
+* 🇯🇵 Japanese - **A1**
 
 ---
 
