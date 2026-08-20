@@ -1,92 +1,159 @@
-## Hi there 👋, I'm Norbert Burchard!
+# Hi there 👋 I'm Norbert Burchard
 
-🚀 Aspiring Cybersecurity and Full-Stack Developer
-🎓 Student at Polsko-Japońska Akademia Technik Komputerowych (PJATK)
-🔐 Focused on Cybersecurity and Full-Stack Programming
-💡 Always looking for new challenges to develop my skills
+### Python / AI Software Engineer & Full-stack Developer
 
-## 💼 Current Projects & Experience
+I build **backend systems, AI-powered applications and data automation pipelines**, with a strong focus on practical solutions that can go from concept to production.
 
-### **Mobile Game App**  
-Currently working on a **mobile application** that features a variety of **outdoor games**. The app offers:
-- Multiple **difficulty levels**  
-- **Game selection filters**  
-- **Achievements tracking**  
-- Interactive **maps** and more.
+My main areas of interest are:
 
-The project focuses on delivering a fun and dynamic user experience, combining game mechanics with real-world locations.
+* 🤖 **Generative AI & LLM integration**
+* 🐍 **Python backend development**
+* 📄 **OCR & document processing**
+* 🔄 **Data pipelines & automation**
+* 🗄️ **PostgreSQL & SQL**
+* 🌐 **Web applications & REST APIs**
+* 🧠 **AI-assisted software development**
 
----
-
-### **Airport App**  
-A **Flight Reservation Management System** built using **Java** and the **Spring Framework**.  
-- Demonstrates **object-oriented programming principles** such as **inheritance**, **associations between classes**, and **encapsulation**.
+I enjoy building systems end-to-end — from data ingestion and backend logic to AI integration, testing and deployment.
 
 ---
 
-### **Perceptron in Python**  
-A simple **neural network model** for **binary classification**, showcasing how to build basic machine learning models in **Python**.
+## 💼 Experience
+
+### Software Engineer — MMD-TC Capital Limited
+
+Currently working on **AI and backend systems**, including:
+
+* Building and developing a **GenAI platform based on Qwen**
+* Integrating **LLMs, OCR, PostgreSQL, web and desktop applications**
+* Training, fine-tuning and optimizing language models
+* Building automated data pipelines processing **10,000+ documents per day**
+* Implementing validation, deduplication and data preparation workflows
+* Designing **backtests and validation frameworks** for AI models
 
 ---
 
-### **Tender**  
-A **project management case study**, where we developed comprehensive project documentation, including:
-- **Risk analysis**
-- **Work breakdown structures**
-- **Resource management plans**
-- **UML diagrams**
+### Full-stack Developer — LogiFact Systems
+
+Worked on business-critical **Warehouse Management Systems (WMS)**.
+
+Responsibilities included:
+
+* Developing and maintaining features for enterprise customers
+* Translating business requirements into technical solutions
+* Supporting production deployments and troubleshooting
+* Building and optimizing **SQL reports**
+* Working with operational and business data
 
 ---
 
-## 📚 Learning & Growth
+### AI / Web Developer — Freelance
 
-- 🎓 Currently pursuing a **Bachelor’s degree in Cybersecurity** at **Polsko-Japońska Akademia Technik Komputerowych (PJATK)**, Warsaw (10.2021 – 07.2025).
-- 🚀 Gaining hands-on experience in **network configuration** and **cybersecurity** through internships at **Cyfrowy Polsat** and **Sante Sp. Z.O.O.**.
-- 🛠️ Enhancing my expertise in **software development**, **system security**, **.NET**, **C#**, **SQL Server**, and **cloud technologies**.
-- 🌱 Actively learning about **mobile app development** and **machine learning** through personal projects.
-- **Languages**: English (B2+), Japanese (A2), Spanish (A1).
+Worked on various AI and web projects, including:
 
----
-
-## 🛠️ Technologies & Tools I Work With
-
-### **Languages**  
-- **C#** 🖥️  
-- **SQL** 🗃️  
-- **Python** 🐍  
-- **Java** ☕  
-- **JavaScript** 🌐  
-- **HTML/CSS** 🖍️
-
-### **Development Tools**  
-- **GitHub** 🌐  
-- **Visual Studio** 💻  
-- **UML** 📊  
-- **Enterprise Architect** 🏗️  
-- **Figma** 🎨  
-- **Postman** 📑
-
-### **Operating Systems**  
-- **Linux** 🐧  
-- **Windows** 💻  
-- **Mac** 🍏  
-- **PowerShell** 🔧
-
-### **Other Tools**  
-- **Microsoft Office** 📑  
-- **Affinity Photo** 🖼️  
-- **Azure DevOps** ⚙️  
-- **PostgreSQL** 🗃️  
-- **Microsoft Office 365** 🏢
+* Machine learning models for sports event prediction
+* Data acquisition, cleaning and processing
+* Web applications using AI models
+* OCR-based systems for processing documents and receipts
+* Reporting and analytics applications
 
 ---
 
-## 💡 Fun Facts:
-I love problem-solving and enjoy thinking outside the box 🧠.
-My average score in the last semester was 4.0.
-I’m a fan of continuous learning and have recently completed a course on Security Systems and application security!
+## 🚀 Featured Projects
 
-## 📫 How to reach me:
-Email: norbert.burchard22@gmail.com
-LinkedIn: Norbert Burchard
-Let’s connect and collaborate on exciting projects!
+### 🤖 GenAI Platform with OCR
+
+An AI platform combining **LLMs, OCR, PostgreSQL and automated workers**.
+
+Key features:
+
+* OCR-based document processing
+* PostgreSQL data storage
+* Multiple background workers managed with `systemd`
+* Automated ingestion and validation of **5,000+ records per day**
+* Model retraining workflow
+* Chat application
+* Analytics and visualization modules
+
+---
+
+### 📧 AI Email Classification System
+
+Machine learning system for automatic email and spam classification.
+
+* Trained on **20,000+ emails**
+* Achieved up to **95% classification accuracy**
+* Automated email processing with scheduled `cron` jobs
+* Automatically moved detected spam
+* Built a web application for:
+
+  * result verification
+  * manual corrections
+  * model retraining
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+`Python` `C#` `SQL / T-SQL`
+
+### Backend & APIs
+
+`.NET` `REST API`
+
+### AI / Machine Learning
+
+`LLM` `Qwen` `OCR` `Data Processing`
+
+### Databases
+
+`PostgreSQL` `SQL Server`
+
+### DevOps & Tools
+
+`Git` `Linux` `systemd` `cron` `Postman`
+
+### AI-assisted Development
+
+`Claude Code` `GPT` `Codex`
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering in Computer Science**
+Polish-Japanese Academy of Information Technology — Warsaw
+
+2021 – 2025
+
+---
+
+## 📜 Certifications
+
+* **Information Systems Security** — CyberSkiller
+* **Personal Data Protection & GDPR** — PIN Consulting
+
+---
+
+## 🌍 Languages
+
+* 🇬🇧 English — **B2/C1**
+* 🇯🇵 Japanese — **A1**
+
+---
+
+## 📫 Contact
+
+📧 **Email:** [norbert.burchard22@gmail.com](mailto:norbert.burchard22@gmail.com)
+
+💼 **LinkedIn:** [linkedin.com/in/norbert-burchard](https://linkedin.com/in/norbert-burchard)
+
+---
+
+### 💡 What I'm interested in
+
+I'm especially interested in projects involving **AI, automation, backend development, LLM-based systems and full-stack applications**.
+
+I'm always open to interesting engineering challenges and opportunities to build useful software.
