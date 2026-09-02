@@ -6,19 +6,19 @@ I build **backend systems, AI-powered applications and data automation pipelines
 
 My main areas of interest are:
 
-* 🤖 **Generative AI & LLM integration**
-* 🐍 **Python backend development**
-* 📄 **OCR & document processing**
-* 🔄 **Data pipelines & automation**
-* 🗄️ **PostgreSQL & SQL**
-* 🌐 **Web applications & REST APIs**
-* 🧠 **AI-assisted software development**
+ **Generative AI & LLM integration**
+ **Python backend development**
+ **OCR & document processing**
+ **Data pipelines & automation**
+ **PostgreSQL & SQL**
+ **Web applications & REST APIs**
+ **AI-assisted software development**
 
 I enjoy building systems end-to-end — from data ingestion and backend logic to AI integration, testing and deployment.
 
 ---
 
-## 💼 Experience
+## Experience
 
 ### Software Engineer - MMD-TC Capital Limited
 
@@ -59,9 +59,9 @@ Worked on various AI and web projects, including:
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🤖 GenAI Platform with OCR
+### GenAI Platform with OCR
 
 An AI platform combining **LLMs, OCR, PostgreSQL and automated workers**.
 
@@ -77,7 +77,7 @@ Key features:
 
 ---
 
-### 📧 AI Email Classification System
+### AI Email Classification System
 
 Machine learning system for automatic email and spam classification.
 
@@ -93,7 +93,7 @@ Machine learning system for automatic email and spam classification.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -121,7 +121,7 @@ Machine learning system for automatic email and spam classification.
 
 ---
 
-## 🎓 Education
+## Education
 
 **Bachelor of Engineering in Computer Science**
 Polish-Japanese Academy of Information Technology - Warsaw
@@ -130,29 +130,29 @@ Polish-Japanese Academy of Information Technology - Warsaw
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 * **Information Systems Security** - CyberSkiller
 * **Personal Data Protection & GDPR** - PIN Consulting
 
 ---
 
-## 🌍 Languages
+## Languages
 
 * 🇬🇧 English - **B2/C1**
 * 🇯🇵 Japanese - **A1**
 
 ---
 
-## 📫 Contact
+## Contact
 
-📧 **Email:** [norbert.burchard22@gmail.com](mailto:norbert.burchard22@gmail.com)
+ **Email:** [norbert.burchard22@gmail.com](mailto:norbert.burchard22@gmail.com)
 
-💼 **LinkedIn:** [linkedin.com/in/norbert-burchard](https://linkedin.com/in/norbert-burchard)
+ **LinkedIn:** [linkedin.com/in/norbert-burchard](https://linkedin.com/in/norbert-burchard)
 
 ---
 
-### 💡 What I'm interested in
+### What I'm interested in
 
 I'm especially interested in projects involving **AI, automation, backend development, LLM-based systems and full-stack applications**.
 
